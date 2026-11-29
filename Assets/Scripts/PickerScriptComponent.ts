@@ -176,4 +176,3 @@ export class PickerScriptComponent extends APJS.BasicScriptComponent {
 
 //TODO
 //background & visualizer
-/// IN THE SHADER, FLOOR OUT 0 and 255 - negatives are undefined

@@ -1,6 +1,6 @@
 {
   "name": "Untitled",
-  "lastModified": "Wed, 25 Nov 2026 01:08:30 GMT",
+  "lastModified": "Sun, 29 Nov 2026 15:24:15 GMT",
   "version": "5.16.0",
   "renderNames": {
     "0": "Default Layer",
@@ -68,9 +68,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 328330130,
-  "durationCreation": 99698833,
-  "durationBackground": 87161478,
+  "durationToCreate": 725275663,
+  "durationCreation": 99919055,
+  "durationBackground": 87256865,
   "effectHint": "",
   "templateID": "templateID_none",
   "overwriteBuiltinGAN": 1,

@@ -67,19 +67,6 @@ let PickerScriptComponent = class PickerScriptComponent extends APJS.BasicScript
         this.r = Math.sqrt(this.r2);
         APJS.EventManager.getGlobalEmitter().on(APJS.EventType.Touch, this.touchCb, this);
         this.screenTransform = this.getSceneObject().getComponent('ScreenTransform');
-        const rgb = this.tuvToRgb(1., 1., 1.);
-        //this.setColor(new APJS.Color(rgb.r, rgb.g, rgb.b, 1.0));
-        console.log(" #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b));
-        console.log(rgb.r);
-        console.log(rgb.g);
-        console.log(rgb.b);
-        console.log("!!!!!");
-        console.log(this.r);
-        //#DFB797
-        //0.9769319134624009
-        //0.8491848454404854
-        //0.6003254426917777
-        //#F9D899
     }
     onUpdate(deltaTime) {
         // null error potential - do inits here
@@ -108,11 +95,6 @@ let PickerScriptComponent = class PickerScriptComponent extends APJS.BasicScript
         const rgb = this.tuvToRgb(this.xyz_tuv(this.y), this.xyz_tuv(this.x), this.xyz_tuv(this.z));
         this.setColor(new APJS.Color(rgb.r, rgb.g, rgb.b, 1.0));
         this.displayText.text = " #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b);
-        console.log(this.x);
-        console.log(" #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b));
-        console.log(rgb.r);
-        console.log(rgb.g);
-        console.log(rgb.b);
     }
     hex(n) {
         const v = Math.trunc(n * 255);
@@ -193,4 +175,3 @@ PickerScriptComponent = __decorate([
 exports.PickerScriptComponent = PickerScriptComponent;
 //TODO
 //background & visualizer
-/// IN THE SHADER, FLOOR OUT 0 and 255 - negatives are undefined

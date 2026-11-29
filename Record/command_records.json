@@ -3,10 +3,10 @@
   "context": {
     "snapshot": {
       "start": {
-        "startTime": 1795540885328
+        "startTime": 1795965770673
       },
       "end": {
-        "endTime": 1795917063009
+        "endTime": 1795965855716
       }
     }
   },
@@ -1162,6 +1162,12 @@
                                 "guid": "e4b9da9f-77df-bf1e-8b98-6899d329c3be"
                               }
                             },
+                            "displayText": {
+                              "type": "Text",
+                              "data": {
+                                "guid": "f7bbd68b-6ef9-f94e-49a7-6128b46a5c6e"
+                              }
+                            },
                             "squareImage": {
                               "type": "Image",
                               "data": {
@@ -1212,7 +1218,7 @@
                             },
                             "r2": {
                               "type": "Number",
-                              "data": 2
+                              "data": 3
                             }
                           },
                           {
@@ -1252,6 +1258,12 @@
                             },
                             "backImage": {
                               "type": "Image",
+                              "data": {
+                                "guid": "null"
+                              }
+                            },
+                            "displayText": {
+                              "type": "Text",
                               "data": {
                                 "guid": "null"
                               }
@@ -2175,8 +2187,8 @@
                             "offsets": {
                               "type": "Vector4f",
                               "data": {
-                                "x": -160,
-                                "y": -40,
+                                "x": -140,
+                                "y": -60,
                                 "z": 760,
                                 "w": 1240
                               }
@@ -2184,14 +2196,14 @@
                             "anchoredPosition": {
                               "type": "Vector2f",
                               "data": {
-                                "x": -160,
+                                "x": -140,
                                 "y": 1240
                               }
                             },
                             "sizeDelta": {
                               "type": "Vector2f",
                               "data": {
-                                "x": 120,
+                                "x": 80,
                                 "y": 480
                               }
                             },
@@ -2526,10 +2538,10 @@
                             "offsets": {
                               "type": "Vector4f",
                               "data": {
-                                "x": 15,
-                                "y": 65,
-                                "z": 15,
-                                "w": 65
+                                "x": 10,
+                                "y": 70,
+                                "z": 10,
+                                "w": 70
                               }
                             },
                             "anchoredPosition": {
@@ -2542,8 +2554,8 @@
                             "sizeDelta": {
                               "type": "Vector2f",
                               "data": {
-                                "x": 50,
-                                "y": 50
+                                "x": 60,
+                                "y": 60
                               }
                             },
                             "pivot": {
@@ -2612,7 +2624,7 @@
                             "texture": {
                               "type": "Texture",
                               "data": {
-                                "guid": "00000000-0000-0000-0000-00000000004g"
+                                "guid": "53950ed1-c1eb-7be7-a26f-46cf397e8c43"
                               }
                             },
                             "segTex": {
@@ -2879,8 +2891,8 @@
                               "data": {
                                 "x": 200,
                                 "y": 320,
-                                "z": -10,
-                                "w": 10
+                                "z": -30,
+                                "w": 30
                               }
                             },
                             "anchoredPosition": {
@@ -2894,7 +2906,7 @@
                               "type": "Vector2f",
                               "data": {
                                 "x": 120,
-                                "y": 20
+                                "y": 60
                               }
                             },
                             "pivot": {
@@ -2963,7 +2975,7 @@
                             "texture": {
                               "type": "Texture",
                               "data": {
-                                "guid": "00000000-0000-0000-0000-000000001543"
+                                "guid": "07339739-5896-5fb7-d7cb-d3acb44510e6"
                               }
                             },
                             "segTex": {
@@ -3152,6 +3164,941 @@
                             "ellipseY": {
                               "type": "Number",
                               "data": 1
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "guid": {
+                          "type": "Guid",
+                          "data": "04d7ef26-3db5-0a7a-a7fb-c198ffd0b072",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Text"
+                        },
+                        "visible": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "children": [],
+                        "components": [
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "ScreenTransform",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "41201173-182b-e7e1-6b4f-d193ec4479bc",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Screen Transform",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "horizontalConstraint": {
+                              "type": "Enum",
+                              "data": "LEFT_AND_FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "LEFT",
+                                "RIGHT",
+                                "LEFT_AND_FIXED",
+                                "RIGHT_AND_FIXED",
+                                "LEFT_AND_RIGHT",
+                                "INVALID"
+                              ]
+                            },
+                            "verticalConstraint": {
+                              "type": "Enum",
+                              "data": "TOP_AND_FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "BOTTOM",
+                                "TOP",
+                                "BOTTOM_AND_FIXED",
+                                "TOP_AND_FIXED",
+                                "BOTTOM_AND_TOP",
+                                "INVALID"
+                              ]
+                            },
+                            "offsets": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 0,
+                                "y": 300,
+                                "z": -640,
+                                "w": -584
+                              }
+                            },
+                            "anchoredPosition": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0,
+                                "y": -584
+                              }
+                            },
+                            "sizeDelta": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 300,
+                                "y": 56
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0,
+                                "y": 1
+                              }
+                            },
+                            "rotation": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "scale": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 1,
+                                "y": 1
+                              }
+                            },
+                            "pixelsPerUnit": {
+                              "type": "Number",
+                              "data": 32
+                            },
+                            "anchors": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 0,
+                                "y": 0,
+                                "z": 1,
+                                "w": 1
+                              }
+                            }
+                          },
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "Text2D",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "f7bbd68b-6ef9-f94e-49a7-6128b46a5c6e",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Text",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "1.2.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "input": {
+                              "type": "String",
+                              "data": " #000000"
+                            },
+                            "textAdaptiveCanvasEnabled": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "fontSize": {
+                              "type": "Number",
+                              "data": 56
+                            },
+                            "fontPixelSize": {
+                              "type": "Number",
+                              "data": 56
+                            },
+                            "fontType": {
+                              "type": "String",
+                              "data": "Classic.ttf"
+                            },
+                            "bold": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "italic": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "underline": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "writingDirection": {
+                              "type": "Enum",
+                              "data": "HORIZONTAL",
+                              "options": [
+                                "HORIZONTAL",
+                                "VERTICAL"
+                              ]
+                            },
+                            "lineBreakType": {
+                              "type": "Enum",
+                              "data": "AutoLineBreak",
+                              "options": [
+                                "AutoLineBreak",
+                                "CutOff",
+                                "Clamp",
+                                "Shrink"
+                              ]
+                            },
+                            "autoFontSizeMin": {
+                              "type": "Number",
+                              "data": 24
+                            },
+                            "autoFontSizeMax": {
+                              "type": "Number",
+                              "data": 96
+                            },
+                            "verticalAlignment": {
+                              "type": "Enum",
+                              "data": "CENTER",
+                              "options": [
+                                "TOP",
+                                "CENTER",
+                                "BOTTOM"
+                              ]
+                            },
+                            "horizontalAlignment": {
+                              "type": "Enum",
+                              "data": "LEFT",
+                              "options": [
+                                "LEFT",
+                                "CENTER",
+                                "RIGHT",
+                                "JUSTIFY"
+                              ]
+                            },
+                            "letterSpacing": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "lineSpacing": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "artText": {
+                              "type": "ArtTextAsset",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000008000"
+                              }
+                            },
+                            "letterFillMode": {
+                              "type": "Enum",
+                              "data": "SOLID",
+                              "options": [
+                                "SOLID",
+                                "TEXTURE",
+                                "GRADIENT"
+                              ]
+                            },
+                            "color": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "letterAlpha": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "letterGradientQuality": {
+                              "type": "Enum",
+                              "data": "TwoColor",
+                              "options": [
+                                "TwoColor",
+                                "ThreeColor"
+                              ]
+                            },
+                            "letterGradientColor1": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "letterGradientColor2": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "letterGradientColor3": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "letterGradientColorPos1": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterGradientColorPos2": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "letterGradientColorPos3": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "letterGradientAngle": {
+                              "type": "Number",
+                              "data": 90
+                            },
+                            "letterGradientRangeMode": {
+                              "type": "Enum",
+                              "data": "ALL",
+                              "options": [
+                                "CHARACTER",
+                                "ALL"
+                              ]
+                            },
+                            "letterTexture": {
+                              "type": "Texture2D",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-00000000001c"
+                              }
+                            },
+                            "letterTextureScale": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "letterTextureOffsetX": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterTextureOffsetY": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "textFillArea": {
+                              "type": "Enum",
+                              "data": "Rect",
+                              "options": [
+                                "Rect",
+                                "Character"
+                              ]
+                            },
+                            "letterTextureFlipX": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "letterTextureFlipY": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "letterTextureAlpha": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "letterTextureAngle": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterTextureRange": {
+                              "type": "Number",
+                              "data": -1
+                            },
+                            "backgroundEnable": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "letterBgAlpha": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "letterBgFillMode": {
+                              "type": "Enum",
+                              "data": "SOLID",
+                              "options": [
+                                "SOLID",
+                                "TEXTURE",
+                                "GRADIENT"
+                              ]
+                            },
+                            "letterBgGradientQuality": {
+                              "type": "Enum",
+                              "data": "TwoColor",
+                              "options": [
+                                "TwoColor",
+                                "ThreeColor"
+                              ]
+                            },
+                            "letterBgColor": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "letterBgGradientColor1": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "letterBgGradientColor2": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "letterBgGradientColor3": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "letterBgGradientColorPos1": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterBgGradientColorPos2": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "letterBgGradientColorPos3": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterBgGradientAngle": {
+                              "type": "Number",
+                              "data": 90
+                            },
+                            "letterBgTexture": {
+                              "type": "Texture2D",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-00000000001d"
+                              }
+                            },
+                            "letterBgTextureScale": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "letterBgTextureOffsetX": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterBgTextureOffsetY": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterBgWidthCustomized": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterBgHeightCustomized": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "letterBgRoundRadiusScale": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "innerShadowEnable": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "innerShadowFillMode": {
+                              "type": "Enum",
+                              "data": "SOLID",
+                              "options": [
+                                "SOLID",
+                                "TEXTURE",
+                                "GRADIENT"
+                              ]
+                            },
+                            "innerShadowGradientQuality": {
+                              "type": "Enum",
+                              "data": "TwoColor",
+                              "options": [
+                                "TwoColor",
+                                "ThreeColor"
+                              ]
+                            },
+                            "innerShadowColorRGBA": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "innerShadowGradientColor1": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "innerShadowGradientColor2": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "innerShadowGradientColor3": {
+                              "type": "Color",
+                              "data": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                              }
+                            },
+                            "innerShadowGradientColorPos1": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "innerShadowGradientColorPos2": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "innerShadowGradientColorPos3": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "innerShadowGradientAngle": {
+                              "type": "Number",
+                              "data": 90
+                            },
+                            "innerShadowGradientRangeMode": {
+                              "type": "Enum",
+                              "data": "ALL",
+                              "options": [
+                                "CHARACTER",
+                                "ALL"
+                              ]
+                            },
+                            "innerShadowTexture": {
+                              "type": "Texture2D",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-00000000001d"
+                              }
+                            },
+                            "innerShadowTextureScale": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "innerShadowTextureOffsetX": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "innerShadowTextureOffsetY": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "innerShadowAlpha": {
+                              "type": "Number",
+                              "data": 0.9
+                            },
+                            "innerShdadowTextFillArea": {
+                              "type": "Enum",
+                              "data": "Rect",
+                              "options": [
+                                "Rect",
+                                "Character"
+                              ]
+                            },
+                            "innerShadowTextureFlipX": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "innerShadowTextureFlipY": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "innerShadowTextureAlpha": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "innerShadowTextureAngle": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "innerShadowTextureRange": {
+                              "type": "Number",
+                              "data": -1
+                            },
+                            "innerShadowDistance": {
+                              "type": "Number",
+                              "data": 5
+                            },
+                            "innerShadowAngle": {
+                              "type": "Number",
+                              "data": -30
+                            },
+                            "innerShadowSmooth": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "glow": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "bloomOption": {
+                              "type": "Enum",
+                              "data": "OutWard",
+                              "options": [
+                                "OutWard",
+                                "Stroke"
+                              ]
+                            },
+                            "bloomColor": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "bloomRtSizeCoeff": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "glowIntensity": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "glowRange": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "glowHorizontalAngle": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "glowVerticalAngle": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "strokes": {
+                              "type": "Vector",
+                              "data": [
+                                {
+                                  "type": "LetterStyleLayer",
+                                  "data": {
+                                    "name": {
+                                      "type": "String",
+                                      "data": ""
+                                    },
+                                    "type": {
+                                      "type": "Enum",
+                                      "data": "STROKE",
+                                      "options": [
+                                        "FILL",
+                                        "STROKE",
+                                        "SHADOW",
+                                        "INNER_SHADOW",
+                                        "SHADOW_STROKE"
+                                      ]
+                                    },
+                                    "enable": {
+                                      "type": "Boolean",
+                                      "data": true
+                                    },
+                                    "alpha": {
+                                      "type": "Number",
+                                      "data": 1
+                                    },
+                                    "renderType": {
+                                      "type": "Enum",
+                                      "data": "SOLID",
+                                      "options": [
+                                        "SOLID",
+                                        "TEXTURE",
+                                        "GRADIENT"
+                                      ]
+                                    },
+                                    "color": {
+                                      "type": "Color",
+                                      "data": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1,
+                                        "a": 1
+                                      }
+                                    },
+                                    "gradientColors": {
+                                      "type": "Vector",
+                                      "data": [
+                                        {
+                                          "type": "Color",
+                                          "data": {
+                                            "r": 1,
+                                            "g": 1,
+                                            "b": 1,
+                                            "a": 1
+                                          }
+                                        },
+                                        {
+                                          "type": "Color",
+                                          "data": {
+                                            "r": 1,
+                                            "g": 1,
+                                            "b": 1,
+                                            "a": 1
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "gradientPoints": {
+                                      "type": "FloatVector",
+                                      "data": [
+                                        {
+                                          "type": "Number",
+                                          "data": 0
+                                        },
+                                        {
+                                          "type": "Number",
+                                          "data": 1
+                                        }
+                                      ]
+                                    },
+                                    "gradientAngle": {
+                                      "type": "Number",
+                                      "data": 90
+                                    },
+                                    "gradientMode": {
+                                      "type": "Enum",
+                                      "data": "ALL",
+                                      "options": [
+                                        "CHARACTER",
+                                        "ALL"
+                                      ]
+                                    },
+                                    "gradientTexture": {
+                                      "type": "Texture",
+                                      "data": {
+                                        "guid": "null"
+                                      }
+                                    },
+                                    "texturePath": {
+                                      "type": "String",
+                                      "data": ""
+                                    },
+                                    "textureFlipX": {
+                                      "type": "Boolean",
+                                      "data": false
+                                    },
+                                    "textureFlipY": {
+                                      "type": "Boolean",
+                                      "data": false
+                                    },
+                                    "textureScale": {
+                                      "type": "Number",
+                                      "data": 1
+                                    },
+                                    "textureAlpha": {
+                                      "type": "Number",
+                                      "data": 1
+                                    },
+                                    "textureAngle": {
+                                      "type": "Number",
+                                      "data": 0
+                                    },
+                                    "textureRange": {
+                                      "type": "Number",
+                                      "data": -1
+                                    },
+                                    "textureBlend": {
+                                      "type": "Enum",
+                                      "data": "NONE",
+                                      "options": [
+                                        "NONE",
+                                        "SOLID",
+                                        "GRADIENT"
+                                      ]
+                                    },
+                                    "texture": {
+                                      "type": "Texture2D",
+                                      "data": {
+                                        "guid": "00000000-0000-0000-0000-00000000001c"
+                                      }
+                                    },
+                                    "textureNoPremultiply": {
+                                      "type": "Boolean",
+                                      "data": true
+                                    },
+                                    "textureOffsetX": {
+                                      "type": "Number",
+                                      "data": 0
+                                    },
+                                    "textureOffsetY": {
+                                      "type": "Number",
+                                      "data": 0
+                                    },
+                                    "strokeWidth": {
+                                      "type": "Number",
+                                      "data": 0.054
+                                    },
+                                    "strokeWidthProxy": {
+                                      "type": "Number",
+                                      "data": 30
+                                    },
+                                    "shadowDistance": {
+                                      "type": "Number",
+                                      "data": 0
+                                    },
+                                    "shadowDistanceProxy": {
+                                      "type": "Number",
+                                      "data": 0
+                                    },
+                                    "shadowAngle": {
+                                      "type": "Number",
+                                      "data": -45
+                                    },
+                                    "shadowFeather": {
+                                      "type": "Number",
+                                      "data": -1
+                                    },
+                                    "shadowFeatherProxy": {
+                                      "type": "Number",
+                                      "data": -6
+                                    },
+                                    "shadowDiffuse": {
+                                      "type": "Number",
+                                      "data": -1
+                                    },
+                                    "shadowStrokes": {
+                                      "type": "Vector",
+                                      "data": []
+                                    },
+                                    "gradientQuality": {
+                                      "type": "Number",
+                                      "data": 0
+                                    },
+                                    "gradientColor1": {
+                                      "type": "Color",
+                                      "data": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1,
+                                        "a": 1
+                                      }
+                                    },
+                                    "gradientColor2": {
+                                      "type": "Color",
+                                      "data": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1,
+                                        "a": 1
+                                      }
+                                    },
+                                    "gradientColor3": {
+                                      "type": "Color",
+                                      "data": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1,
+                                        "a": 1
+                                      }
+                                    },
+                                    "gradientColorPos1": {
+                                      "type": "Number",
+                                      "data": 0
+                                    },
+                                    "gradientColorPos2": {
+                                      "type": "Number",
+                                      "data": 1
+                                    },
+                                    "gradientColorPos3": {
+                                      "type": "Number",
+                                      "data": 0.5
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            "shadows": {
+                              "type": "Vector",
+                              "data": []
+                            },
+                            "bendType": {
+                              "type": "Enum",
+                              "data": "None",
+                              "options": [
+                                "None",
+                                "OnPath",
+                                "OnArc"
+                              ]
+                            },
+                            "arcAngle": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "layoutMode": {
+                              "type": "Enum",
+                              "data": "FixedSize",
+                              "options": [
+                                "AutoSize",
+                                "AutoHeight",
+                                "AutoWidth",
+                                "FixedSize"
+                              ]
+                            },
+                            "richStr": {
+                              "type": "String",
+                              "data": " #000000"
+                            },
+                            "templateId": {
+                              "type": "String",
+                              "data": ""
                             }
                           }
                         ]
@@ -3382,6 +4329,60 @@
             {
               "guid": {
                 "type": "Guid",
+                "data": "716c2f75-d597-8b94-d119-5d00104bcebd",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "tuv-rgb"
+              },
+              "type": {
+                "type": "String",
+                "data": "kMGSubgraph",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "/Users/toneyalexander/projects/ColorPickerEffect/Assets/Subgraphs/tuv-rgb.msubgraph",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.1.0",
+                "readonly": true
+              },
+              "subAssets": []
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "b89dcb41-f936-9c77-8a1d-b526ec2a98c3",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "uv-r2"
+              },
+              "type": {
+                "type": "String",
+                "data": "kMGSubgraph",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "/Users/toneyalexander/projects/ColorPickerEffect/Assets/Subgraphs/uv-r2.msubgraph",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.1.0",
+                "readonly": true
+              },
+              "subAssets": []
+            },
+            {
+              "guid": {
+                "type": "Guid",
                 "data": "8dce63be-387f-5ef6-268f-07c50f05e5ee",
                 "readonly": true
               },
@@ -3543,15 +4544,15 @@
               "subAssets": [],
               "width": {
                 "type": "Number",
-                "data": 8
+                "data": 16
               },
               "height": {
                 "type": "Number",
-                "data": 8
+                "data": 16
               },
               "artifactFileSize": {
                 "type": "Number",
-                "data": 119
+                "data": 106
               },
               "assetType": {
                 "type": "String",
@@ -3674,15 +4675,15 @@
               "subAssets": [],
               "width": {
                 "type": "Number",
-                "data": 8
+                "data": 16
               },
               "height": {
                 "type": "Number",
-                "data": 8
+                "data": 16
               },
               "artifactFileSize": {
                 "type": "Number",
-                "data": 104
+                "data": 106
               },
               "assetType": {
                 "type": "String",
@@ -3731,6 +4732,268 @@
               "filterMag": {
                 "type": "Enum",
                 "data": "Nearest",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "07339739-5896-5fb7-d7cb-d3acb44510e6",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "handle"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "/Users/toneyalexander/projects/ColorPickerEffect/Assets/Textures/handle.png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 512
+              },
+              "height": {
+                "type": "Number",
+                "data": 256
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 2601
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "53950ed1-c1eb-7be7-a26f-46cf397e8c43",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "ring"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "/Users/toneyalexander/projects/ColorPickerEffect/Assets/Textures/ring.png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 256
+              },
+              "height": {
+                "type": "Number",
+                "data": 256
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 4370
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
                 "options": [
                   "Nearest",
                   "Linear"
@@ -3997,6 +5260,10 @@
                 "type": "Number",
                 "data": 0.1
               },
+              "_Custom_Float_6": {
+                "type": "Number",
+                "data": 0
+              },
               "_Custom_Float_3": {
                 "type": "Number",
                 "data": 0.2
@@ -4146,6 +5413,10 @@
                 "readonly": true
               },
               "subAssets": [],
+              "_Custom_Float_5": {
+                "type": "Number",
+                "data": 0
+              },
               "_Custom_Float": {
                 "type": "Number",
                 "data": 0.5
@@ -4270,49 +5541,6 @@
               }
             }
           ]
-        },
-        "subCommands": []
-      }
-    },
-    {
-      "actionId": "none",
-      "actionType": "do",
-      "source": "API",
-      "commands": {
-        "name": "DeleteAsset",
-        "data": {
-          "input": {
-            "guid": "e6489f02-7c34-30a8-6c3b-e6a3d4e9bc02"
-          },
-          "output": {
-            "deletedAssetInfo": {
-              "guid": {
-                "type": "Guid",
-                "data": "e6489f02-7c34-30a8-6c3b-e6a3d4e9bc02",
-                "readonly": true
-              },
-              "name": {
-                "type": "String",
-                "data": "tuv-rgb"
-              },
-              "type": {
-                "type": "String",
-                "data": "kMGSubgraph",
-                "readonly": true
-              },
-              "filePath": {
-                "type": "String",
-                "data": "/Users/toneyalexander/projects/ColorPickerEffect/Assets/Materials/tuv-rgb.msubgraph",
-                "readonly": true
-              },
-              "version": {
-                "type": "Version",
-                "data": "0.1.0",
-                "readonly": true
-              },
-              "subAssets": []
-            }
-          }
         },
         "subCommands": []
       }

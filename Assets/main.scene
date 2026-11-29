@@ -1145,7 +1145,7 @@ serializedProperty:
     _inner_input: !<str> " #000000"
     _lineBreakType: 1
     _loopAnimationAssetID: !<str> ""
-    _maxInputWords: 50
+    _maxInputWords: 0
     _outAnimationAssetID: !<str> ""
     _tabType: 0
     _textAdaptiveCanvasEnabled: false
@@ -1166,7 +1166,7 @@ activeTextStyle: {localId: 32}
 letters:
   - __class: Letter
     name: !<str> ""
-    guid: {a: 812554211143594873, b: 4475236698740987554}
+    guid: {a: 5206417913661204462, b: 14700901525088552346}
     utf8: !<str> " "
     initialPosition: {x: -2881.063, y: 6.103516e-05}
     position: {x: -2881.063, y: 6.103516e-05}
@@ -1178,7 +1178,7 @@ letters:
     letterStyle: {localId: 32}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 7369909016389447093, b: 15820200643212715176}
+    guid: {a: 451519286071229106, b: 3491958961837650817}
     utf8: !<str> "#"
     initialPosition: {x: -2382.447, y: 107.5201}
     position: {x: -2382.447, y: 107.5201}
@@ -1190,7 +1190,7 @@ letters:
     letterStyle: {localId: 32}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 16521451161885701167, b: 12046192186406758039}
+    guid: {a: 15368605040555249916, b: 14837299657303649424}
     utf8: !<str> 0
     initialPosition: {x: -1663.25, y: 106.96}
     position: {x: -1663.25, y: 106.96}
@@ -1202,7 +1202,7 @@ letters:
     letterStyle: {localId: 32}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 10467319410822516063, b: 8798579588042221751}
+    guid: {a: 4918158920664875442, b: 10539051040940751287}
     utf8: !<str> 0
     initialPosition: {x: -977.6158, y: 106.96}
     position: {x: -977.6158, y: 106.96}
@@ -1214,7 +1214,7 @@ letters:
     letterStyle: {localId: 32}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 1243566212663636779, b: 2646488214972019871}
+    guid: {a: 1460877977509006200, b: 14474930797503834039}
     utf8: !<str> 0
     initialPosition: {x: -291.9816, y: 106.96}
     position: {x: -291.9816, y: 106.96}
@@ -1226,7 +1226,7 @@ letters:
     letterStyle: {localId: 32}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 15873216973057308315, b: 7107536040226582701}
+    guid: {a: 9530109084206432564, b: 10878430143681205896}
     utf8: !<str> 0
     initialPosition: {x: 393.6526, y: 106.96}
     position: {x: 393.6526, y: 106.96}
@@ -1238,7 +1238,7 @@ letters:
     letterStyle: {localId: 32}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 5354392357894937502, b: 3253238049733906595}
+    guid: {a: 18036227310732467406, b: 12409952365956151231}
     utf8: !<str> 0
     initialPosition: {x: 1079.287, y: 106.96}
     position: {x: 1079.287, y: 106.96}
@@ -1250,7 +1250,7 @@ letters:
     letterStyle: {localId: 32}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 6287025816708318753, b: 16349214555816848029}
+    guid: {a: 13206114510968024725, b: 4257795532243863456}
     utf8: !<str> 0
     initialPosition: {x: 1764.921, y: 106.96}
     position: {x: 1764.921, y: 106.96}
