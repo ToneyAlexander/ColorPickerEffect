@@ -34,10 +34,11 @@ let PickerScriptComponent = class PickerScriptComponent extends APJS.BasicScript
         this.T_NAME = "_Custom_Float_2";
         this.U_NAME = "_Custom_Float_3";
         this.V_NAME = "_Custom_Float";
-        this.SQUARE_R2 = "_Custom_Float_5";
-        this.SLIDER_R2 = "_Custom_Float_6";
+        this.SQUARE_R = "_Custom_Float_5";
+        this.SLIDER_R = "_Custom_Float_6";
         this.init = true;
-        this.r2 = 2;
+        this.r2 = 2.5;
+        this.r = 0;
         this.touchCb = (event) => {
             const t = event.args[0];
             const phase = t.phase;
@@ -63,8 +64,22 @@ let PickerScriptComponent = class PickerScriptComponent extends APJS.BasicScript
         };
     }
     onStart() {
+        this.r = Math.sqrt(this.r2);
         APJS.EventManager.getGlobalEmitter().on(APJS.EventType.Touch, this.touchCb, this);
         this.screenTransform = this.getSceneObject().getComponent('ScreenTransform');
+        const rgb = this.tuvToRgb(1., 1., 1.);
+        //this.setColor(new APJS.Color(rgb.r, rgb.g, rgb.b, 1.0));
+        console.log(" #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b));
+        console.log(rgb.r);
+        console.log(rgb.g);
+        console.log(rgb.b);
+        console.log("!!!!!");
+        console.log(this.r);
+        //#DFB797
+        //0.9769319134624009
+        //0.8491848454404854
+        //0.6003254426917777
+        //#F9D899
     }
     onUpdate(deltaTime) {
         // null error potential - do inits here
@@ -77,8 +92,8 @@ let PickerScriptComponent = class PickerScriptComponent extends APJS.BasicScript
             this.sliderImage.materials[0].setFloat(this.T_NAME, this.xyz_tuv(this.x));
             this.sliderImage.materials[0].setFloat(this.U_NAME, this.xyz_tuv(this.y));
             this.squareImage.materials[0].setFloat(this.V_NAME, this.xyz_tuv(this.z));
-            this.squareImage.materials[0].setFloat(this.SQUARE_R2, this.r2);
-            this.sliderImage.materials[0].setFloat(this.SLIDER_R2, this.r2);
+            this.squareImage.materials[0].setFloat(this.SQUARE_R, this.r);
+            this.sliderImage.materials[0].setFloat(this.SLIDER_R, this.r);
         }
     }
     getScreenPosition(normalizedPos) {
@@ -93,6 +108,11 @@ let PickerScriptComponent = class PickerScriptComponent extends APJS.BasicScript
         const rgb = this.tuvToRgb(this.xyz_tuv(this.y), this.xyz_tuv(this.x), this.xyz_tuv(this.z));
         this.setColor(new APJS.Color(rgb.r, rgb.g, rgb.b, 1.0));
         this.displayText.text = " #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b);
+        console.log(this.x);
+        console.log(" #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b));
+        console.log(rgb.r);
+        console.log(rgb.g);
+        console.log(rgb.b);
     }
     hex(n) {
         const v = Math.trunc(n * 255);
@@ -111,8 +131,8 @@ let PickerScriptComponent = class PickerScriptComponent extends APJS.BasicScript
     }
     xyz_tuv(n) {
         // xyz range from 0 to 1
-        // tuv range from -r2 to r2
-        return (n * 2 - 1) * this.r2;
+        // tuv range from -r to r
+        return (n * 2 - 1) * this.r;
     }
     tuvToRgb(t, u, v) {
         const x = (t - 0.15) / 0.45;

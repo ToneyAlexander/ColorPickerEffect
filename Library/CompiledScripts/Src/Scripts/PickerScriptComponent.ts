@@ -43,18 +43,38 @@ export class PickerScriptComponent extends APJS.BasicScriptComponent {
   private U_NAME = "_Custom_Float_3";
   private V_NAME = "_Custom_Float";
 
-  private SQUARE_R2 = "_Custom_Float_5";
-  private SLIDER_R2 = "_Custom_Float_6";
+  private SQUARE_R = "_Custom_Float_5";
+  private SLIDER_R = "_Custom_Float_6";
 
   private init: boolean = true;
 
   @serializeProperty
-  public r2: number = 2;
+  public r2: number = 2.5;
+  private r: number = 0;
 
   onStart() {
+    this.r = Math.sqrt(this.r2);
     APJS.EventManager.getGlobalEmitter().on(APJS.EventType.Touch, this.touchCb, this);
 
     this.screenTransform = this.getSceneObject().getComponent('ScreenTransform') as APJS.ScreenTransform;
+
+    const rgb = this.tuvToRgb(1., 1., 1.)
+    //this.setColor(new APJS.Color(rgb.r, rgb.g, rgb.b, 1.0));
+    console.log(" #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b))
+    console.log(rgb.r)
+    console.log(rgb.g)
+    console.log(rgb.b)
+
+    console.log("!!!!!")
+    console.log(this.r)
+
+    //#DFB797
+
+
+    //0.9769319134624009
+    //0.8491848454404854
+    //0.6003254426917777
+    //#F9D899
   }
 
   onUpdate(deltaTime: number) {
@@ -72,8 +92,8 @@ export class PickerScriptComponent extends APJS.BasicScriptComponent {
       this.sliderImage.materials[0].setFloat(this.U_NAME, this.xyz_tuv(this.y));
       this.squareImage.materials[0].setFloat(this.V_NAME, this.xyz_tuv(this.z));
 
-      this.squareImage.materials[0].setFloat(this.SQUARE_R2, this.r2);
-      this.sliderImage.materials[0].setFloat(this.SLIDER_R2, this.r2);
+      this.squareImage.materials[0].setFloat(this.SQUARE_R, this.r);
+      this.sliderImage.materials[0].setFloat(this.SLIDER_R, this.r);
     }
 
   }
@@ -125,6 +145,12 @@ export class PickerScriptComponent extends APJS.BasicScriptComponent {
     this.setColor(new APJS.Color(rgb.r, rgb.g, rgb.b, 1.0));
 
     this.displayText.text = " #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b);
+
+    console.log(this.x)
+    console.log(" #" + this.hex(rgb.r) + this.hex(rgb.g) + this.hex(rgb.b))
+    console.log(rgb.r)
+    console.log(rgb.g)
+    console.log(rgb.b)
   }
 
   hex(n: number): string {
@@ -147,8 +173,8 @@ export class PickerScriptComponent extends APJS.BasicScriptComponent {
 
   xyz_tuv(n: number): number {
     // xyz range from 0 to 1
-    // tuv range from -r2 to r2
-    return (n * 2 - 1) * this.r2;
+    // tuv range from -r to r
+    return (n * 2 - 1) * this.r;
   }
 
   tuvToRgb(t: number, u: number, v: number) {
