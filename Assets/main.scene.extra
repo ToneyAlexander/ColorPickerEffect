@@ -264,24 +264,6 @@
   },
   {
     "guid": {
-      "a": "1257a908-67b6-59fd-efcb-765c96a08557",
-      "b": ""
-    },
-    "objGuid": "Guid(11334316491286746851, 295634722338737799)",
-    "extraType": "UserComponentEditor",
-    "name": "PickerScriptComponent",
-    "version": "0.1.0",
-    "rttiType": "PickerScriptComponent",
-    "editable": true,
-    "_lazyUpgrateVersion": "0.1.0",
-    "extendedInfo": {
-      "isVisibleInInspector": true,
-      "expanded": true
-    },
-    "resGuid": "d35db5d1-aed0-7701-15e8-954aec439603"
-  },
-  {
-    "guid": {
       "a": "ec9a70ee-a5a3-f71f-ae80-9b07935eaaaf",
       "b": ""
     },

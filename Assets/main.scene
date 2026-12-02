@@ -173,7 +173,7 @@ entities:
             displayText: {localId: 39}
             dot: {localId: 25}
             frontImage: {localId: 30}
-            r2: 3
+            r2: 2.5
             sliderHandle: {localId: 26}
             sliderImage: {localId: 27}
             sliderMaterial: {localId: 1, path: 621b20d8-24aa-c2c9-78af-23ad5a9e8fe2--621b20d8-24aa-c2c9-78af-23ad5a9e8fe2.material}
@@ -181,20 +181,6 @@ entities:
             squareImage: {localId: 29}
             squareMaterial: {localId: 1, path: 694eded8-80ad-7f7d-a27f-c33533f88222--694eded8-80ad-7f7d-a27f-c33533f88222.material}
             squareTransform: {localId: 20}
-        enabled: true
-        className: !<str> d35db5d1-aed0-7701-15e8-954aec439603
-      - __class: DynamicComponent
-        name: !<str> ""
-        guid: {a: 11334316491286746851, b: 295634722338737799}
-        serializedProperty:
-          __class: ScriptSerializedProperty
-          name: !<str> ""
-          guid: {a: 4416313641895579091, b: 5074329829721714090}
-          properties:
-            __class: Map
-            r2: 2
-            sliderMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000093--00000000-0000-0000-0000-000000000093.material}
-            squareMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000093--00000000-0000-0000-0000-000000000093.material}
         enabled: true
         className: !<str> d35db5d1-aed0-7701-15e8-954aec439603
     layer: 0

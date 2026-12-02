@@ -173,6 +173,3 @@ export class PickerScriptComponent extends APJS.BasicScriptComponent {
     return Math.max(Math.min(n, 255), 0);
   }
 }
-
-//TODO
-//background & visualizer

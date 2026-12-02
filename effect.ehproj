@@ -1,6 +1,6 @@
 {
   "name": "Untitled",
-  "lastModified": "Sun, 29 Nov 2026 15:24:15 GMT",
+  "lastModified": "Wed, 02 Dec 2026 05:13:16 GMT",
   "version": "5.16.0",
   "renderNames": {
     "0": "Default Layer",
@@ -68,9 +68,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 725275663,
-  "durationCreation": 99919055,
-  "durationBackground": 87256865,
+  "durationToCreate": 947816270,
+  "durationCreation": 322459662,
+  "durationBackground": 308392443,
   "effectHint": "",
   "templateID": "templateID_none",
   "overwriteBuiltinGAN": 1,
@@ -100,11 +100,11 @@
     "amz:Guid(10179249890151700314, 9276755292447742389)"
   ],
   "lastSceneView": 0,
-  "effectSize": 1349027,
+  "effectSize": 1734345,
   "effectPackagePath": "/Users/toneyalexander/Library/Application Support/EffectHouse/Instances/Instance1/submit/package/effect.zip",
   "perfTested": true,
   "effectUploadResult": {
-    "uri": "/obj/tiktok-effect-public-us/effects/effect/xKGZj2CsBrLx8uRqQSxWbP_0664a042daf2eca6918bb060c6e18dcb",
-    "url": "https://lf16-effect.tiktokcdn.com//obj/tiktok-effect-public-us/effects/effect/xKGZj2CsBrLx8uRqQSxWbP_0664a042daf2eca6918bb060c6e18dcb"
+    "uri": "/obj/tiktok-effect-public-us/effects/effect/ULRfDZNMXB5uuwxx959GEn_31e915eeabb05fc05d4c85276b4b9f9a",
+    "url": "https://lf16-effect.tiktokcdn.com//obj/tiktok-effect-public-us/effects/effect/ULRfDZNMXB5uuwxx959GEn_31e915eeabb05fc05d4c85276b4b9f9a"
   }
 }

@@ -173,5 +173,3 @@ PickerScriptComponent = __decorate([
     component()
 ], PickerScriptComponent);
 exports.PickerScriptComponent = PickerScriptComponent;
-//TODO
-//background & visualizer

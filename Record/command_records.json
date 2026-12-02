@@ -6,7 +6,7 @@
         "startTime": 1795965770673
       },
       "end": {
-        "endTime": 1795965855716
+        "endTime": 1796188396316
       }
     }
   },
@@ -5543,6 +5543,176 @@
           ]
         },
         "subCommands": []
+      }
+    },
+    {
+      "actionId": "8f00524e-bce0-88cc-4af7-68bacf076384",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "ce0364fe-6f48-3fb3-ab74-17f23593841a",
+            "properties": [
+              {
+                "property": "r2",
+                "value": {
+                  "type": "Number",
+                  "data": 2.5
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "UserComponentEditor",
+            "guid": "ce0364fe-6f48-3fb3-ab74-17f23593841a",
+            "changes": [
+              {
+                "property": "r2",
+                "oldValue": 3,
+                "newValue": 2.5
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "GetScene",
+            "source": "commands.data.output.renderGroups[0].sceneObjects[0].children[0].components[1].guid.data",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "e4a2058e-27df-acca-a684-1d558df63643",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "DeleteComponent",
+        "data": {
+          "input": {
+            "guid": "1257a908-67b6-59fd-efcb-765c96a08557"
+          },
+          "output": {
+            "deletedComponentInfo": {
+              "type": {
+                "type": "String",
+                "data": "PickerScriptComponent",
+                "readonly": true
+              },
+              "guid": {
+                "type": "Guid",
+                "data": "1257a908-67b6-59fd-efcb-765c96a08557",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "PickerScriptComponent",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.1.0",
+                "readonly": true
+              },
+              "enabled": {
+                "type": "Boolean",
+                "data": true
+              },
+              "resGuid": {
+                "type": "String",
+                "data": "d35db5d1-aed0-7701-15e8-954aec439603"
+              },
+              "frontImage": {
+                "type": "Image",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "backImage": {
+                "type": "Image",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "displayText": {
+                "type": "Text",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "squareImage": {
+                "type": "Image",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "squareTransform": {
+                "type": "ScreenTransform",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "sliderImage": {
+                "type": "Image",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "sliderTransform": {
+                "type": "ScreenTransform",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "dot": {
+                "type": "ScreenTransform",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "sliderHandle": {
+                "type": "ScreenTransform",
+                "data": {
+                  "guid": "null"
+                }
+              },
+              "squareMaterial": {
+                "type": "Material",
+                "data": {
+                  "guid": "00000000-0000-0000-0000-000000000093"
+                }
+              },
+              "sliderMaterial": {
+                "type": "Material",
+                "data": {
+                  "guid": "00000000-0000-0000-0000-000000000093"
+                }
+              },
+              "r2": {
+                "type": "Number",
+                "data": 2
+              }
+            }
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "GetScene",
+            "source": "commands.data.output.renderGroups[0].sceneObjects[0].children[0].components[2].guid.data",
+            "target": "commands.data.input.guid"
+          }
+        ]
       }
     }
   ]
