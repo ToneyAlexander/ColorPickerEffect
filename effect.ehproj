@@ -1,6 +1,6 @@
 {
   "name": "Untitled",
-  "lastModified": "Wed, 02 Dec 2026 05:13:16 GMT",
+  "lastModified": "Wed, 02 Dec 2026 05:26:49 GMT",
   "version": "5.16.0",
   "renderNames": {
     "0": "Default Layer",
@@ -68,9 +68,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 947816270,
-  "durationCreation": 322459662,
-  "durationBackground": 308392443,
+  "durationToCreate": 948629206,
+  "durationCreation": 323272598,
+  "durationBackground": 308435810,
   "effectHint": "",
   "templateID": "templateID_none",
   "overwriteBuiltinGAN": 1,
@@ -97,14 +97,26 @@
   },
   "fromNewUserGuide": false,
   "selectedIdList": [
-    "amz:Guid(10179249890151700314, 9276755292447742389)"
+    "amz:Guid(3335010740377920392, 5820852500618379160)"
   ],
-  "lastSceneView": 0,
-  "effectSize": 1734345,
-  "effectPackagePath": "/Users/toneyalexander/Library/Application Support/EffectHouse/Instances/Instance1/submit/package/effect.zip",
+  "lastSceneView": 1,
+  "effectSize": 1734364,
+  "effectPackagePath": "/Users/toneyalexander/Library/Application Support/EffectHouse/Instances/Instance1/Submit/package/effect.zip",
   "perfTested": true,
   "effectUploadResult": {
-    "uri": "/obj/tiktok-effect-public-us/effects/effect/ULRfDZNMXB5uuwxx959GEn_31e915eeabb05fc05d4c85276b4b9f9a",
-    "url": "https://lf16-effect.tiktokcdn.com//obj/tiktok-effect-public-us/effects/effect/ULRfDZNMXB5uuwxx959GEn_31e915eeabb05fc05d4c85276b4b9f9a"
+    "uri": "/obj/tiktok-effect-public-us/effects/effect/E8iRxPD6KypJRX6z5pP9LG_266e9ec09c89dc3df30890a86a0918bc",
+    "url": "https://lf16-effect.tiktokcdn.com//obj/tiktok-effect-public-us/effects/effect/E8iRxPD6KypJRX6z5pP9LG_266e9ec09c89dc3df30890a86a0918bc"
+  },
+  "exportPerformance": {
+    "zipDuration": 143,
+    "effectPackageDumpDuration": 0,
+    "beforeExportDuration": 25,
+    "beforeExportingAmazingSceneDuration": 11,
+    "onExportDuration": 55,
+    "onExportSaveAssetsDuration": 15,
+    "afterExportDuration": 1,
+    "ioDuration": 0,
+    "vfxReplaceGuidDuration": 0,
+    "writeConfigFilesDuration": 11
   }
 }

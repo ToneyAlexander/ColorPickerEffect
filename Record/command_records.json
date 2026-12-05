@@ -6,7 +6,7 @@
         "startTime": 1795965770673
       },
       "end": {
-        "endTime": 1796188396316
+        "endTime": 1796435576911
       }
     }
   },
@@ -5710,6 +5710,798 @@
             "type": "guid",
             "sourceId": "GetScene",
             "source": "commands.data.output.renderGroups[0].sceneObjects[0].children[0].components[2].guid.data",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "85bb06cc-4ce9-9556-f2dd-42fad078af49",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetRenderGroup",
+        "data": {
+          "input": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "properties": [
+              {
+                "property": "enabled",
+                "value": {
+                  "type": "Boolean",
+                  "data": false
+                }
+              }
+            ]
+          },
+          "output": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "changes": [
+              {
+                "property": "enabled",
+                "oldValue": true,
+                "newValue": false
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "GetScene",
+            "source": "commands.data.output.renderGroups[2].guid.data",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "0897aee2-a86c-9d32-81c9-f3779c25666b",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetRenderGroup",
+        "data": {
+          "input": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "properties": [
+              {
+                "property": "enabled",
+                "value": {
+                  "type": "Boolean",
+                  "data": true
+                }
+              }
+            ]
+          },
+          "output": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "changes": [
+              {
+                "property": "enabled",
+                "oldValue": false,
+                "newValue": true
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "85bb06cc-4ce9-9556-f2dd-42fad078af49",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "c796d333-d3df-36ae-271f-81650569cfe5",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetRenderGroup",
+        "data": {
+          "input": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "properties": [
+              {
+                "property": "enabled",
+                "value": {
+                  "type": "Boolean",
+                  "data": false
+                }
+              }
+            ]
+          },
+          "output": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "changes": [
+              {
+                "property": "enabled",
+                "oldValue": true,
+                "newValue": false
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "0897aee2-a86c-9d32-81c9-f3779c25666b",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "66e2fc4d-1090-5833-e251-feccf409e089",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetRenderGroup",
+        "data": {
+          "input": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "properties": [
+              {
+                "property": "enabled",
+                "value": {
+                  "type": "Boolean",
+                  "data": true
+                }
+              }
+            ]
+          },
+          "output": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "changes": [
+              {
+                "property": "enabled",
+                "oldValue": false,
+                "newValue": true
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "c796d333-d3df-36ae-271f-81650569cfe5",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "c6df95f9-6d06-80f2-9ce9-bc8ade537108",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetRenderGroup",
+        "data": {
+          "input": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "properties": [
+              {
+                "property": "enabled",
+                "value": {
+                  "type": "Boolean",
+                  "data": false
+                }
+              }
+            ]
+          },
+          "output": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "changes": [
+              {
+                "property": "enabled",
+                "oldValue": true,
+                "newValue": false
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "66e2fc4d-1090-5833-e251-feccf409e089",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "8f7ef9e6-1fd4-a130-71e0-890f08f55d47",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "cb013ba7-78dd-70a6-afd3-d56a2af7676f",
+            "properties": [
+              {
+                "property": "localPosition",
+                "value": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "Transform",
+            "guid": "cb013ba7-78dd-70a6-afd3-d56a2af7676f",
+            "changes": [
+              {
+                "property": "localPosition",
+                "oldValue": {
+                  "x": 0,
+                  "y": -9,
+                  "z": 0
+                },
+                "newValue": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "GetScene",
+            "source": "commands.data.output.renderGroups[0].sceneObjects[0].children[0].children[0].components[0].guid.data",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "11e2d103-8e89-386c-f303-ad15df092daf",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "89bc4827-59fd-ea0b-9af1-1aac71a2fdfe",
+            "properties": [
+              {
+                "property": "localPosition",
+                "value": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "Transform",
+            "guid": "89bc4827-59fd-ea0b-9af1-1aac71a2fdfe",
+            "changes": [
+              {
+                "property": "localPosition",
+                "oldValue": {
+                  "x": 0,
+                  "y": -9,
+                  "z": 0
+                },
+                "newValue": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "GetScene",
+            "source": "commands.data.output.renderGroups[0].sceneObjects[0].children[0].children[2].components[0].guid.data",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "ad92c3bf-7024-1e75-9d2a-4837ecc4f35d",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "89bc4827-59fd-ea0b-9af1-1aac71a2fdfe",
+            "properties": [
+              {
+                "property": "localPosition",
+                "value": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": -9,
+                    "z": 0
+                  }
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "Transform",
+            "guid": "89bc4827-59fd-ea0b-9af1-1aac71a2fdfe",
+            "changes": [
+              {
+                "property": "localPosition",
+                "oldValue": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "newValue": {
+                  "x": 0,
+                  "y": -9,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "11e2d103-8e89-386c-f303-ad15df092daf",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "d8a73fae-958c-a251-8a54-4e41e0f49d89",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "cb013ba7-78dd-70a6-afd3-d56a2af7676f",
+            "properties": [
+              {
+                "property": "localPosition",
+                "value": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": -9,
+                    "z": 0
+                  }
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "Transform",
+            "guid": "cb013ba7-78dd-70a6-afd3-d56a2af7676f",
+            "changes": [
+              {
+                "property": "localPosition",
+                "oldValue": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "newValue": {
+                  "x": 0,
+                  "y": -9,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "8f7ef9e6-1fd4-a130-71e0-890f08f55d47",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "1856f7b9-b170-b20e-891f-b17980d12e64",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetRenderGroup",
+        "data": {
+          "input": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "properties": [
+              {
+                "property": "enabled",
+                "value": {
+                  "type": "Boolean",
+                  "data": true
+                }
+              }
+            ]
+          },
+          "output": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "changes": [
+              {
+                "property": "enabled",
+                "oldValue": false,
+                "newValue": true
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "c6df95f9-6d06-80f2-9ce9-bc8ade537108",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "523272a3-133b-1c06-6ed7-cea10895229e",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetRenderGroup",
+        "data": {
+          "input": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "properties": [
+              {
+                "property": "enabled",
+                "value": {
+                  "type": "Boolean",
+                  "data": false
+                }
+              }
+            ]
+          },
+          "output": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "changes": [
+              {
+                "property": "enabled",
+                "oldValue": true,
+                "newValue": false
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "1856f7b9-b170-b20e-891f-b17980d12e64",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "dd07d4a1-10da-4b8e-be95-bdc04806b3c9",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "cb013ba7-78dd-70a6-afd3-d56a2af7676f",
+            "properties": [
+              {
+                "property": "localPosition",
+                "value": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "Transform",
+            "guid": "cb013ba7-78dd-70a6-afd3-d56a2af7676f",
+            "changes": [
+              {
+                "property": "localPosition",
+                "oldValue": {
+                  "x": 0,
+                  "y": -9,
+                  "z": 0
+                },
+                "newValue": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "d8a73fae-958c-a251-8a54-4e41e0f49d89",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "0e566731-9af2-b01f-3417-4563b17a6387",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "89bc4827-59fd-ea0b-9af1-1aac71a2fdfe",
+            "properties": [
+              {
+                "property": "localPosition",
+                "value": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "Transform",
+            "guid": "89bc4827-59fd-ea0b-9af1-1aac71a2fdfe",
+            "changes": [
+              {
+                "property": "localPosition",
+                "oldValue": {
+                  "x": 0,
+                  "y": -9,
+                  "z": 0
+                },
+                "newValue": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "ad92c3bf-7024-1e75-9d2a-4837ecc4f35d",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "6a692abb-2cb7-ecff-6a2f-78546ac69077",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "89bc4827-59fd-ea0b-9af1-1aac71a2fdfe",
+            "properties": [
+              {
+                "property": "localPosition",
+                "value": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": -9,
+                    "z": 0
+                  }
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "Transform",
+            "guid": "89bc4827-59fd-ea0b-9af1-1aac71a2fdfe",
+            "changes": [
+              {
+                "property": "localPosition",
+                "oldValue": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "newValue": {
+                  "x": 0,
+                  "y": -9,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "0e566731-9af2-b01f-3417-4563b17a6387",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "cdfd4325-9ee9-ba50-7728-da7cfd86d825",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetComponent",
+        "data": {
+          "input": {
+            "guid": "cb013ba7-78dd-70a6-afd3-d56a2af7676f",
+            "properties": [
+              {
+                "property": "localPosition",
+                "value": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": -9,
+                    "z": 0
+                  }
+                }
+              }
+            ]
+          },
+          "output": {
+            "componentType": "Transform",
+            "guid": "cb013ba7-78dd-70a6-afd3-d56a2af7676f",
+            "changes": [
+              {
+                "property": "localPosition",
+                "oldValue": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "newValue": {
+                  "x": 0,
+                  "y": -9,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "dd07d4a1-10da-4b8e-be95-bdc04806b3c9",
+            "source": "commands.data.output.guid",
+            "target": "commands.data.input.guid"
+          }
+        ]
+      }
+    },
+    {
+      "actionId": "fda014df-486e-fe76-5ea1-17d4c376ff4e",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "SetRenderGroup",
+        "data": {
+          "input": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "properties": [
+              {
+                "property": "enabled",
+                "value": {
+                  "type": "Boolean",
+                  "data": true
+                }
+              }
+            ]
+          },
+          "output": {
+            "guid": "3eb22caf-1b3e-fd84-0672-48efd3df138a",
+            "changes": [
+              {
+                "property": "enabled",
+                "oldValue": false,
+                "newValue": true
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      },
+      "context": {
+        "dependencies": [
+          {
+            "type": "guid",
+            "sourceId": "523272a3-133b-1c06-6ed7-cea10895229e",
+            "source": "commands.data.output.guid",
             "target": "commands.data.input.guid"
           }
         ]
